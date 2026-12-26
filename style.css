@@ -1,0 +1,32 @@
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    font-family: sans-serif;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    background-color: #f9f9f9;
+}
+
+.card.hidden {
+    display: none;
+}
